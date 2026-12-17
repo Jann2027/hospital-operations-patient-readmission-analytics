@@ -47,8 +47,6 @@ hospital-analytics-end-to-end/
 │   └── hospital_analytics.pbix      # Power BI dashboard (3 pages)
 ├── notebooks/
 │   ├── readmission_model.ipynb      # ML pipeline with XGBoost and SHAP
-│   ├── readmission_model.pkl        # Trained XGBoost model (joblib)
-│   └── model_metrics.txt            # AUC and classification report
 ├── screenshots/                      # Dashboard and model charts
 └── docs/
     └── data_dictionary.csv
