@@ -74,8 +74,6 @@ Readmission rates, mortality patterns, and patient risk segmentation.
 <img width="1358" height="733" alt="Screenshot 2026-05-25 162528" src="https://github.com/user-attachments/assets/beea697b-9170-4eae-aaea-8de02ffd10df" />
 
 
-> 📂 **Open the dashboard**: download [`dashboards/hospital_analytics.pbix`](dashboards/hospital_analytics.pbix) in Power BI Desktop.
-
 ## Readmission Prediction Model
 
 A machine learning pipeline predicting whether an encounter will lead to another encounter within 30 days. Implemented in Python with Scikit-learn, XGBoost, and SHAP.
