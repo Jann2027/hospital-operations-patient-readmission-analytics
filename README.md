@@ -77,8 +77,6 @@ Readmission rates, mortality patterns, and patient risk segmentation.
 
 
 > 📂 **Open the dashboard**: download [`dashboards/hospital_analytics.pbix`](dashboards/hospital_analytics.pbix) in Power BI Desktop.
->
-> *The dashboard is connected to a local SQL Server instance. Cached data is embedded in the file, so all visuals are viewable without a live connection. Refreshing requires the database from `sql/01_setup_sqlserver.sql`.*
 
 ## Readmission Prediction Model
 
@@ -121,11 +119,6 @@ The beeswarm reveals the *direction* of each feature's effect on individual pred
 - Used the broad readmission definition (any encounter within 30 days). The strict CMS clinical definition (inpatient-to-inpatient) would be a harder, separate modelling problem.
 - One chronic-care patient (1,381 ambulatory encounters) heavily influences predictions. A production version would stratify by chronic-care status.
 
-📓 **See the full notebook**: ## 📓 Notebook
-
-`notebooks/readmission_model.ipynb`
-
-🔗 [Open Notebook](https://github.com/jumma786/hospital-analytics-end-to-end/blob/main/notebooks/readmission_model.ipynb.ipynb)
 
 ## Data Quality Process
 
@@ -136,7 +129,7 @@ Before any analysis, a full data quality audit was run. Key findings:
 - **53 encounters dated after the patient's death date** — flagged as likely admin/billing entries; kept for cost analysis, excluded from patient-level analysis.
 - **One chronic-care patient with 1,381 lifetime encounters** — not a data error, documented to prevent misinterpretation in readmission analysis.
 
-Full details in [`data_quality_findings.md`](data_quality_findings.md).
+
 
 ## Key Findings
 
